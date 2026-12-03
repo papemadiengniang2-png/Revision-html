@@ -1,0 +1,720 @@
+.navbar {
+    background-color: rgba(165, 42, 42, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: fixed;
+    padding: 0 70px 0 70px;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    backdrop-filter: blur(8px);
+}
+
+.navbar-left1 {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    left: 30px;
+    list-style: none;
+    font-weight: bolder;
+}
+
+.lien {
+    text-decoration: none;
+    color: white;
+}
+
+.Accueil:hover {
+    text-decoration: underline;
+}
+
+.Acc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.btn-dec {
+    width: 100px;
+    height: 30px;
+    border-radius: 6px;
+    background-color: bisque;
+    border: none;
+    text-align: center;
+}
+
+.Acc-content {
+    height: 440px;
+    width: 100%;
+    margin-top: 60px;
+    border-radius: 8px;
+    background-image: url(cafe\ banniere.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    color: white;
+}
+
+.te {
+    font-size: 20px;
+}
+
+.tex {
+    font-size: 39px;
+
+}
+
+.Propos {
+    display: grid;
+    margin-top: 10px;
+    grid-template-columns: repeat(2, 4Fr);
+    gap: 20px;
+    padding: 2px;
+    margin-top: 10px;
+}
+
+.propos-content {
+    border: 2px solid brown;
+    padding: 20px;
+    height: 100px;
+    border-radius: 8px;
+}
+
+.Sec-Propos {
+    margin-top: 20px;
+}
+
+.pro-con-con {
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.Apropos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+.Sec-galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.Sec-galerie-content {
+    height: 230px;
+    transition: 0.5s ease;
+    position: relative;
+}
+
+.Sec-galerie-content:hover {
+    transform: scale(1.1);
+}
+
+.Galer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bolder;
+    margin-top: 10px;
+}
+
+.imge {
+    border-radius: 12px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.text-gal {
+    position: absolute;
+    top: 150px;
+    left: 10px;
+    color: white;
+}
+
+.cafedelice {
+    padding: 0 100px 0 100px;
+    color: brown;
+}
+
+.tex2 {
+    font-weight: bolder;
+    font-size: 27px;
+}
+
+.news {
+    height: 400px;
+    width: 97%;
+    border: 2px solid brown;
+    margin-top: 20px;
+    border-radius: 8px;
+    background-color: rgb(246, 251, 255);
+    display: grid;
+    grid-template-columns: repeat(1, 6fr);
+    text-align: center;
+    padding: 0 0px 0 20px;
+
+}
+
+.btn-send {
+    background-color: brown;
+    border-radius: 8px;
+    width: max-content;
+    height: max-content;
+    color: white;
+    padding: 0 12px 0 12px;
+    border: 2px solid brown;
+    text-align: center;
+    margin-top: 4px;
+}
+
+.inpu {
+    width: 90%;
+    border-radius: 8px;
+    border: 1px solid brown;
+    padding: 6px;
+}
+
+.col {
+    color: brown;
+    font-weight: bold;
+}
+
+.footer {
+    border: 1px solid brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 30px;
+    border-radius: 8px;
+    margin-top: 5px;
+    background-color: brown;
+}
+
+
+
+@media(max-width:480px) {
+
+    .navbar {
+        background-color: rgba(165, 42, 42, 0.3);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        position: fixed;
+        padding: 0 70px 0 70px;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 999;
+        backdrop-filter: blur(8px);
+    }
+
+    .navbar-left1 {
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        border: 2px solid white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar-right {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        left: 30px;
+        list-style: none;
+        font-weight: bolder;
+    }
+
+    .lien {
+        text-decoration: none;
+        color: white;
+    }
+
+    .Accueil:hover {
+        text-decoration: underline;
+    }
+
+    .Acc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+
+    .btn-dec {
+        width: 100px;
+        height: 30px;
+        border-radius: 6px;
+        background-color: bisque;
+        border: none;
+        text-align: center;
+    }
+
+    .Acc-content {
+        height: 440px;
+        width: 100%;
+        margin-top: 60px;
+        border-radius: 8px;
+        background-image: url(cafe\ banniere.jpeg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .te {
+        font-size: 20px;
+    }
+
+    .tex {
+        font-size: 39px;
+
+    }
+
+    .Propos {
+        display: grid;
+        margin-top: 10px;
+        grid-template-columns: repeat(1, 4Fr);
+        gap: 20px;
+        padding: 2px;
+        margin-top: 10px;
+    }
+
+    .propos-content {
+        border: 2px solid brown;
+        padding: 20px;
+        height: fit-content;
+        border-radius: 8px;
+    }
+
+    .Sec-Propos {
+        margin-top: 20px;
+    }
+
+    .pro-con-con {
+        font-weight: bolder;
+        font-size: 20px;
+    }
+
+    .Apropos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        font-weight: bolder;
+    }
+
+    .Sec-galerie {
+        display: grid;
+        grid-template-columns: repeat(1, 4fr);
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .Sec-galerie-content {
+        height: 230px;
+        transition: 0.5s ease;
+        position: relative;
+    }
+
+    .Sec-galerie-content:hover {
+        transform: scale(1.1);
+    }
+
+    .Galer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        font-weight: bolder;
+        margin-top: 10px;
+    }
+
+    .imge {
+        border-radius: 12px;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+    }
+
+    .text-gal {
+        position: absolute;
+        top: 130px;
+        left: 10px;
+        color: white;
+    }
+
+    .cafedelice {
+        padding: 0 10px 0 10px;
+        color: brown;
+    }
+
+    .tex2 {
+        font-weight: bolder;
+        font-size: 27px;
+    }
+
+    .news {
+        height: 400px;
+        width: 100%;
+        border: 2px solid brown;
+        margin-top: 20px;
+        border-radius: 8px;
+        background-color: rgb(246, 251, 255);
+        display: grid;
+        grid-template-columns: repeat(1, 6fr);
+        text-align: center;
+        padding: 0 0px 0 0px;
+
+    }
+
+    .btn-send {
+        background-color: brown;
+        border-radius: 8px;
+        width: max-content;
+        height: max-content;
+        color: white;
+        padding: 0 12px 0 12px;
+        border: 2px solid brown;
+        text-align: center;
+        margin-top: 4px;
+    }
+
+    .inpu {
+        width: 90%;
+        border-radius: 8px;
+        border: 1px solid brown;
+        padding: 6px;
+    }
+
+    .inpuu {
+        text-align: center;
+    }
+
+    .col {
+        color: brown;
+        font-weight: bold;
+
+    }
+
+    .footer {
+        border: 1px solid brown;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        height: 30px;
+        border-radius: 8px;
+        margin-top: 5px;
+        background-color: brown;
+        text-align: center;
+    }
+}
+
+
+
+
+@media(min-width:481px) and (max-width:1023px) {
+    .navbar {
+        background-color: rgba(165, 42, 42, 0.3);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        position: fixed;
+        padding: 0 70px 0 70px;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 999;
+        backdrop-filter: blur(8px);
+    }
+
+    .navbar-left1 {
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        border: 2px solid white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar-right {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        left: 30px;
+        list-style: none;
+        font-weight: bolder;
+    }
+
+    .lien {
+        text-decoration: none;
+        color: white;
+    }
+
+    .Accueil:hover {
+        text-decoration: underline;
+    }
+
+    .Acc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+
+    .btn-dec {
+        width: 100px;
+        height: 30px;
+        border-radius: 6px;
+        background-color: bisque;
+        border: none;
+        text-align: center;
+    }
+
+    .Acc-content {
+        height: 440px;
+        width: 100%;
+        margin-top: 60px;
+        border-radius: 8px;
+        background-image: url(cafe\ banniere.jpeg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .te {
+        font-size: 20px;
+    }
+
+    .tex {
+        font-size: 39px;
+
+    }
+
+    .Propos {
+        display: grid;
+        margin-top: 10px;
+        grid-template-columns: repeat(2, 4Fr);
+        gap: 20px;
+        padding: 2px;
+        margin-top: 10px;
+    }
+
+    .propos-content {
+        border: 2px solid brown;
+        padding: 20px;
+        height: fit-content;
+        border-radius: 8px;
+    }
+
+    .Sec-Propos {
+        margin-top: 20px;
+    }
+
+    .pro-con-con {
+        font-weight: bolder;
+        font-size: 20px;
+    }
+
+    .Apropos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        font-weight: bolder;
+    }
+
+    .Sec-galerie {
+        display: grid;
+        grid-template-columns: repeat(2, 3fr);
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .Sec-galerie-content {
+        height: 230px;
+        transition: 0.5s ease;
+        position: relative;
+    }
+
+    .Sec-galerie-content:hover {
+        transform: scale(1.1);
+    }
+
+    .Galer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        font-weight: bolder;
+        margin-top: 10px;
+    }
+
+    .imge {
+        border-radius: 12px;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+    }
+
+    .text-gal {
+        position: absolute;
+        top: 130px;
+        left: 10px;
+        color: white;
+    }
+
+    .cafedelice {
+        padding: 0 50px 0 50px;
+        color: brown;
+    }
+
+    .tex2 {
+        font-weight: bolder;
+        font-size: 27px;
+    }
+
+    .news {
+        height: 400px;
+        width: 100%;
+        border: 2px solid brown;
+        margin-top: 20px;
+        border-radius: 8px;
+        background-color: rgb(246, 251, 255);
+        display: grid;
+        grid-template-columns: repeat(1, 6fr);
+        text-align: center;
+        padding: 0 0px 0 0px;
+
+    }
+
+    .btn-send {
+        background-color: brown;
+        border-radius: 8px;
+        width: max-content;
+        height: max-content;
+        color: white;
+        padding: 0 12px 0 12px;
+        border: 2px solid brown;
+        text-align: center;
+        margin-top: 4px;
+    }
+
+    .inpu {
+        width: 90%;
+        border-radius: 8px;
+        border: 1px solid brown;
+        padding: 6px;
+    }
+
+    .inpuu {
+        text-align: center;
+    }
+
+    .col {
+        color: brown;
+        font-weight: bold;
+
+    }
+
+    .footer {
+        border: 1px solid brown;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        height: 30px;
+        border-radius: 8px;
+        margin-top: 5px;
+        background-color: brown;
+    }
+}
+
+
+#menu {
+    display: none;
+}
+
+.burger {
+    display: none;
+}
+
+@media (max-width: 1023px){
+
+
+    .navbar{
+        padding: 0 20px;
+    }
+
+    .burger{
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        color: black;
+    }
+
+    .navbar-right{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: brown;
+        padding: 20%;
+        gap: 20px;
+        width: 180px;
+    }
+
+    #menu:checked ~ span .navbar-right{
+        display: flex;
+    }
+}
